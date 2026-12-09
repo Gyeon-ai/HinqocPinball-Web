@@ -1,0 +1,12 @@
+{
+  "site": "힌콕",
+  "images": {
+    "keyEnv": "PERSONACON_KEY",
+    "magic": "HQPC1",
+    "dirs": [
+      "assets/personacons"
+    ],
+    "label": "그림"
+  },
+  "manifestIcons": true
+}
